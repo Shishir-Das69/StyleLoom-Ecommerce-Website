@@ -1,0 +1,4 @@
+import React from 'react';
+export default function TestimonialsSection() {
+  return <section>Testimonials</section>;
+}
